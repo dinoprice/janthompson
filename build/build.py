@@ -83,9 +83,9 @@ HOME = '''<section class="hero"><div class="wrap"><div class="hero-copy">
 
 <section><div class="wrap duo"><div class="portrait"><img src="{{/img/jan-thompson.jpg}}" alt="Portrait of Jan Thompson" width="1000" height="1194" loading="lazy"></div>
 <div><h2>The person you meet is the person who negotiates</h2>
-<p class="lead">Large consultancies often sell with a partner and staff the work with junior analysts. We're a two-principal firm, so that can't happen here.</p>
-<p>Jan leads every client relationship, contract redline and payer meeting. Dino Price runs the numbers behind them: rate models, price-transparency benchmarks and vendor risk reviews.</p>
-<div class="actions"><a class="link" href="{{/about}}">Meet Jan and Dino</a></div></div></div></section>
+<p class="lead">Large consultancies often sell with a partner and staff the work with junior analysts. Here, Jan does the work herself.</p>
+<p>Jan leads every client relationship, contract redline and payer meeting, backed by rate models and price-transparency benchmarks.</p>
+<div class="actions"><a class="link" href="{{/about}}">Meet Jan</a></div></div></div></section>
 ''' + close("Have a renewal coming up?", "In a 20-minute briefing, Jan will walk you through a sample benchmark and tell you whether we're a fit.")
 
 SERV = phead("Managed care contracting, from the first rate model to the last underpaid claim", "Hire us for one contract, a full payer portfolio, or ongoing support in place of a full-time managed care executive.") + '''
@@ -137,7 +137,7 @@ WHO = phead("Who we help", "We work across Greater Houston and Texas with organi
 <div class="row" id="brokers"><h3>Independent benefits brokers</h3><div><p>Competing with the national houses takes more than a repricing spreadsheet. We give independent Texas advisors an outsourced managed care desk.</p><ul><li>Client claims mapped against local price-transparency data</li><li>Direct bundles negotiated with local independent providers</li><li>Administrators, pharmacy benefit managers and vendors scored on contract terms and data security</li></ul><a class="link" href="{{/contact}}">Request a briefing</a></div></div>
 <div class="row" id="employers"><h3>Self-funded employers</h3><div><p>For Texas employers with roughly 100 to 2,500 employees who are ready to stop renting a network and start choosing one. We're glad to work alongside your current broker.</p><ul><li>A clear view of where plan dollars go, and which facilities cost more than they should</li><li>Tiered networks and direct agreements with high-value local providers</li><li>Documented review of plan vendors and fees</li></ul><a class="link" href="{{/services#plans}}">See reviews for plan sponsors</a></div></div>
 <div class="row" id="partners"><h3>Administrators, coalitions, MSOs and law firms</h3><div><ul><li><b>Independent third-party administrators:</b> senior contracting help for direct hospital deals and specialty carve-outs</li><li><b>Employer coalitions and chambers:</b> shared purchasing for Centers of Excellence and tiered networks</li><li><b>MSOs and private equity platforms:</b> consistent payer contracts and bundle pricing across multiple tax IDs</li><li><b>Benefits attorneys and fiduciary advisors:</b> technical review of plan fees, pharmacy spread and vendor risk</li></ul></div></div>
-</div></div></section>''' + close("Tell us where you sit", "Provider, broker or employer, the first conversation is 20 minutes with a principal.")
+</div></div></section>''' + close("Tell us where you sit", "Provider, broker or employer, the first conversation is 20 minutes with Jan.")
 
 def field(p, name, label, typ="text", req=False, ac="", need="", cls="f"):
     r = " required" if req else ""
@@ -177,19 +177,15 @@ TIME = [("2012 to today", "Managed healthcare consultant, Houston", "Strategy an
  ("2003 to 2005", "Managed care consultant, Dallas", "Built managed care strategy and contracts for a large North Texas health system's joint-venture hospitals."),
  ("1997 to 2003", "Regional Contract Manager, Aetna", "Oversaw contracting across five states, led a team in the Prudential integration, and helped rewrite the company's standard provider contracts."),
  ("1990 to 1997", "Network Development Consultant, United HealthCare, Houston", "Contracted with hospitals, physician groups and specialty networks. Team leader for the Travelers/MetLife and MetraHealth/United integrations.")]
-ABOUT = phead("Two principals. No handoffs.", "One of us has spent her career in payer and provider contracting. The other builds the analysis and checks the risk.") + '''
+ABOUT = phead("Senior experience. No handoffs.", "Jan Thompson has spent her career in payer and provider contracting, and she stays on your project from start to finish.") + '''
 <section><div class="wrap duo" style="align-items:start"><div class="portrait"><img src="{{/img/jan-thompson.jpg}}" alt="Portrait of Jan Thompson" width="1000" height="1194"></div>
 <div><h2>Jan Thompson</h2><p class="role">Managing Principal</p>
 <p class="lead">Jan has worked in managed care contracting since 1990, on both sides of the table.</p>
 <p>She has negotiated for national carriers, for providers, and as an independent consultant to both. At Aetna she served on the group that rewrote the company's standard provider contracts. At CIGNA she directed contracting for Texas and Oklahoma.</p>
 <p>At the firm, Jan leads client relationships, contract redlines, network design and every negotiation.</p></div></div>
 <div class="wrap"><h2 style="margin-top:4.5rem">Jan's career in contracting</h2><ol class="time">''' + "".join(f'<li><b>{y}</b><div><h3>{t}</h3><p>{d}</p></div></li>' for y, t, d in TIME) + '''</ol></div></section>
-<section class="mist"><div class="wrap bio-s"><img src="{{/img/dino-price.jpg}}" alt="Portrait of Dino Price" width="480" height="480" loading="lazy">
-<div class="narrow"><h2>Dino Price</h2><p class="role">Principal, Analytics, Risk and Operations</p>
-<p>Dino builds the claims and rate models, benchmarks prices against published transparency data, and reviews vendors for cybersecurity and fiduciary risk. He also produces the reports and tools clients use to make decisions.</p>
-<p>His background is in cybersecurity, privacy and third-party risk, including work in healthcare.</p></div></div></section>
-<section><div class="wrap"><h2>How we work</h2><div class="rows">
-<div class="row"><h3>Principals do the work</h3><p>The person who scopes your project is the one redlining your contract and sitting across from the payer.</p></div>
+<section class="mist"><div class="wrap"><h2>How we work</h2><div class="rows">
+<div class="row"><h3>Jan does the work</h3><p>The person who scopes your project is the one redlining your contract and sitting across from the payer.</p></div>
 <div class="row"><h3>We know both sides</h3><p>Understanding how a health plan models unit cost helps you see which requests it can accept.</p></div>
 <div class="row"><h3>Fixed fees up front</h3><p>You know the price and the deliverables of a diagnostic before you sign.</p></div></div></div></section>
 ''' + close("Talk with Jan", "A 20-minute briefing doesn't commit you to anything.")
@@ -210,7 +206,7 @@ PAGES = [
  ("/services", "Managed Care Contracting Services | Jan Thompson Consulting", "Rate modeling, payer contract benchmarking, negotiation, value-based design, leakage audits, credentialing and direct-to-employer contracting in Texas.", SERV),
  ("/diagnostic", "4-Week Payer Contract Diagnostic | Jan Thompson Consulting", "A fixed-fee, 4-week review of your payer rates, contracts and direct-to-employer readiness for Houston practices and surgery centers.", DIAG),
  ("/who-we-help", "Who We Help | Jan Thompson Consulting", "Managed care help for independent practices, ambulatory surgery centers, benefits brokers, self-funded employers, TPAs and MSOs in Texas.", WHO),
- ("/about", "About Jan Thompson and Dino Price | Jan Thompson Consulting", "Jan Thompson has worked in payer and provider contracting since 1990, with United HealthCare, Aetna, CIGNA and Apria. Meet the firm's two principals.", ABOUT),
+ ("/about", "About Jan Thompson | Jan Thompson Consulting", "Jan Thompson has worked in payer and provider contracting since 1990, with United HealthCare, Aetna, CIGNA and Apria. Meet the firm's Managing Principal.", ABOUT),
  ("/contact", "Request a Briefing | Jan Thompson Consulting", "Request a 20-minute briefing with Jan Thompson in Houston, Texas, or call 214-734-9950.", CONTACT),
  ("/privacy", "Privacy | Jan Thompson Consulting", "How Jan Thompson Consulting handles the details you send through this website.", PRIV),
  ("/404", "Page Not Found | Jan Thompson Consulting", "This page could not be found.", NF)]
@@ -253,7 +249,7 @@ def preview(out):
         return "#" + s.split("#")[1] if "#" in s else "#p-" + (s.strip("/") or "home")
     views = "".join(f'<div class="view" id="p-{u.strip("/") or "home"}"{"" if u == "/" else " hidden"}>{b}</div>' for u, _, _, b in PAGES if u != "/404")
     h = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jan Thompson Consulting website preview</title>
-<meta name="claude:search" content="Website preview for a boutique managed care consulting firm. Navy, sage and teal branding, with pages for services, a 4-week diagnostic, audiences, the principals and a briefing request form. A visitor browses the pages from the top menu.">
+<meta name="claude:search" content="Website preview for a boutique managed care consulting firm. Navy, sage and teal branding, with pages for services, a 4-week diagnostic, audiences, the founder's background and a briefing request form. A visitor browses the pages from the top menu.">
 <link rel="stylesheet" href="css/style.css"><style>[hidden]{{display:none!important}}</style></head><body data-preview="1">
 {header("")}<main id="main">{views}</main>{FOOTER}<script src="js/main.js"></script><script>
 {{const go=()=>{{const el=document.getElementById(location.hash.slice(1)||"p-home");if(!el||el.id==="main")return;const v=el.closest(".view");if(!v)return;

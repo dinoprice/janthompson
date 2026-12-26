@@ -6,5 +6,6 @@
 - `_headers` sets a strict Content Security Policy: no inline scripts, no outside fonts or images.
 - Brand: navy #0D1C3D, sage #4A7C82, teal #0B7F83, bright teal #22B3B4. Red #B9262C is only for contract markup. Montserrat for headings, Source Serif 4 for text.
 - Owner decisions (Dec 26, 2026): no prices, fees or credit terms on the site. The Employer Guide and HealthQuest are left out until the owner uploads the material and approves its use.
+- Don't mention Dino Price on the site yet (owner, Dec 26, 2026). A partners or members page will introduce him later; his earlier bio and photo are in git history.
 - Never publish Jan's home address or personal email, client names, or HealthQuest material. Don't invent results or testimonials.
 - Secrets go in the Cloudflare dashboard, never here.
