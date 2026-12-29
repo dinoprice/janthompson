@@ -17,7 +17,7 @@ Styles are in `css/style.css`, the form script in `js/main.js`, the form handler
 Until one of these is done, the form asks visitors to call 214-734-9950, so no request is lost silently.
 
 - **Email each lead (Resend, as on agilegrc.com):** verify `janthompsonsolutions.com` in Resend. Then add these under the Worker's **Settings > Variables and Secrets**, as secrets: `RESEND_API_KEY`, and `LEAD_ALERT_TO` (the inbox, or several separated by commas). Optional: `LEAD_ALERT_FROM`.
-- **Keep a record (D1):** create a database named `janthompson-leads`, then follow the comment in `wrangler.jsonc`. The table is created on the first lead.
+- **Keep a record (D1):** done. The `janthompson-leads` database is bound as `DB` in `wrangler.jsonc`, and the `leads` table is created on the first lead. Read leads in the dashboard under **Storage & Databases > D1 > janthompson-leads > Console**, with `SELECT * FROM leads ORDER BY id DESC;`.
 - **Spam check (optional):** create a Turnstile widget, put its site key in `js/main.js`, and add its secret as `TURNSTILE_SECRET_KEY`.
 
 ## Before launch

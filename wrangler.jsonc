@@ -9,10 +9,10 @@
     "binding": "ASSETS",
     "not_found_handling": "404-page",
     "run_worker_first": ["/api/*"]
-  }
-  // To store leads, create a D1 database named "janthompson-leads", then add a comma after
-  // the brace above, uncomment this block and paste in the database ID:
-  // "d1_databases": [
-  //   { "binding": "DB", "database_name": "janthompson-leads", "database_id": "PASTE-ID-HERE" }
-  // ]
+  },
+  // Each lead is also saved here (table "leads", created on the first lead).
+  // Read them in the Cloudflare dashboard: Storage & Databases > D1 > janthompson-leads > Console.
+  "d1_databases": [
+    { "binding": "DB", "database_name": "janthompson-leads", "database_id": "b53719cb-9f73-41df-8f07-77aca26128f8" }
+  ]
 }
